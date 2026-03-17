@@ -1,0 +1,306 @@
+import type { Destination, TourPackage } from '@/types'
+
+export const seedDestinations: Destination[] = [
+  {
+    id: 'd1',
+    name: 'Bali',
+    country: 'Indonesia',
+    continent: 'Asia',
+    category: 'Beach',
+    description: 'A tropical paradise known for its forested volcanic mountains, iconic rice paddies, beaches and coral reefs. The island is home to religious sites such as cliffside Uluwatu Temple.',
+    images: [
+      'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800',
+      'https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=800',
+      'https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800',
+      'https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800',
+    ],
+    highlights: ['Tanah Lot Temple', 'Ubud Monkey Forest', 'Tegallalang Rice Terraces', 'Seminyak Beach', 'Mount Batur Sunrise Trek'],
+    bestTime: 'April – October (dry season)',
+    rating: 4.8,
+  },
+  {
+    id: 'd2',
+    name: 'Santorini',
+    country: 'Greece',
+    continent: 'Europe',
+    category: 'Island',
+    description: 'A stunning crescent-shaped island in the Aegean Sea, famous for its whitewashed buildings with blue-domed churches, dramatic cliffs, and spectacular sunsets over the caldera.',
+    images: [
+      'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800',
+      'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800',
+      'https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?w=800',
+      'https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800',
+    ],
+    highlights: ['Oia Sunset', 'Fira Town', 'Red Beach', 'Akrotiri Archaeological Site', 'Caldera Boat Tour'],
+    bestTime: 'May – October',
+    rating: 4.9,
+  },
+  {
+    id: 'd3',
+    name: 'Machu Picchu',
+    country: 'Peru',
+    continent: 'South America',
+    category: 'Heritage',
+    description: 'An ancient Inca citadel set high in the Andes Mountains above the Sacred Valley. A 15th-century masterpiece of engineering and architecture, surrounded by clouds and lush jungle.',
+    images: [
+      'https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800',
+      'https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800',
+      'https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?w=800',
+      'https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=800',
+    ],
+    highlights: ['Sun Gate (Inti Punku)', 'Huayna Picchu Peak', 'Inca Trail Trek', 'Sacred Valley', 'Aguas Calientes'],
+    bestTime: 'May – September (dry season)',
+    rating: 4.9,
+  },
+  {
+    id: 'd4',
+    name: 'Safari in Serengeti',
+    country: 'Tanzania',
+    continent: 'Africa',
+    category: 'Wildlife',
+    description: 'One of Africa\'s greatest wildlife spectacles — vast open savannahs teeming with lions, elephants, giraffes and the world-famous Great Migration of wildebeest and zebra.',
+    images: [
+      'https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800',
+      'https://images.unsplash.com/photo-1547970810-dc1eac37d174?w=800',
+      'https://images.unsplash.com/photo-1504608524841-42584120d693?w=800',
+      'https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800',
+    ],
+    highlights: ['Great Migration', 'Ngorongoro Crater', 'Hot Air Balloon Safari', 'Big Five Game Drive', 'Maasai Village Visit'],
+    bestTime: 'June – October (Great Migration)',
+    rating: 4.9,
+  },
+  {
+    id: 'd5',
+    name: 'Kyoto',
+    country: 'Japan',
+    continent: 'Asia',
+    category: 'Cultural',
+    description: 'Japan\'s ancient capital, home to over 1,600 Buddhist temples, hundreds of Shinto shrines, immaculate gardens, geisha districts and some of the world\'s most refined cuisine.',
+    images: [
+      'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800',
+      'https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800',
+      'https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800',
+      'https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?w=800',
+    ],
+    highlights: ['Fushimi Inari Shrine', 'Arashiyama Bamboo Grove', 'Kinkaku-ji Golden Pavilion', 'Gion Geisha District', 'Philosopher\'s Path'],
+    bestTime: 'March – May (cherry blossom) or October – November (autumn)',
+    rating: 4.8,
+  },
+  {
+    id: 'd6',
+    name: 'Amalfi Coast',
+    country: 'Italy',
+    continent: 'Europe',
+    category: 'Coastal',
+    description: 'A stunning stretch of coastline on the southern edge of Italy\'s Sorrentine Peninsula, featuring precipitous cliffs, picturesque villages, terraced lemon groves and crystal-clear waters.',
+    images: [
+      'https://images.unsplash.com/photo-1534445538923-ab38668ef9b8?w=800',
+      'https://images.unsplash.com/photo-1538681105587-85640961bf8b?w=800',
+      'https://images.unsplash.com/photo-1612698093158-e07ac200d44e?w=800',
+      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800',
+    ],
+    highlights: ['Positano Village', 'Path of the Gods Hike', 'Ravello Gardens', 'Boat Tour of Sea Caves', 'Limoncello Tasting'],
+    bestTime: 'May – June or September – October',
+    rating: 4.7,
+  },
+  {
+    id: 'd7',
+    name: 'New Zealand Fjords',
+    country: 'New Zealand',
+    continent: 'Oceania',
+    category: 'Adventure',
+    description: 'Fiordland National Park — a remote wilderness of towering peaks, plunging fjords, ancient rainforests and roaring waterfalls. Milford Sound is the crown jewel.',
+    images: [
+      'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=800',
+      'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800',
+      'https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800',
+      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800',
+    ],
+    highlights: ['Milford Sound Cruise', 'Routeburn Track', 'Doubtful Sound', 'Kayaking in Fjords', 'Bioluminescent Caves'],
+    bestTime: 'November – April',
+    rating: 4.8,
+  },
+  {
+    id: 'd8',
+    name: 'Petra',
+    country: 'Jordan',
+    continent: 'Asia',
+    category: 'Heritage',
+    description: 'The Rose City — a historical and archaeological city carved into rose-red cliffs by the Nabataeans over 2,000 years ago. One of the world\'s most extraordinary ancient sites.',
+    images: [
+      'https://images.unsplash.com/photo-1548786811-dd6e453ccca7?w=800',
+      'https://images.unsplash.com/photo-1565019011521-b965d992ab48?w=800',
+      'https://images.unsplash.com/photo-1601581874030-95f0d21fde4e?w=800',
+      'https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=800',
+    ],
+    highlights: ['The Treasury (Al-Khazneh)', 'The Siq Gorge', 'Monastery (Ad Deir)', 'High Place of Sacrifice', 'Petra by Night'],
+    bestTime: 'March – May or September – November',
+    rating: 4.8,
+  },
+]
+
+export const seedPackages: TourPackage[] = [
+  {
+    id: 'p1',
+    title: 'Ultimate Bali Escape',
+    destinationId: 'd1',
+    price: 1299,
+    duration: 8,
+    difficulty: 'Easy',
+    includes: ['Round-trip flights', 'Hotel (7 nights)', 'Daily breakfast', 'Private driver', 'Temple entrance fees', 'Cooking class'],
+    excludes: ['Travel insurance', 'Personal expenses', 'Optional tours', 'Lunches & dinners'],
+    images: [
+      'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800',
+      'https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrival in Bali', description: 'Transfer to hotel, welcome dinner in Seminyak.' },
+      { day: 2, title: 'Ubud Cultural Day', description: 'Visit Monkey Forest, rice terraces, and Ubud Palace.' },
+      { day: 3, title: 'Volcano Trek', description: 'Pre-dawn hike up Mount Batur for sunrise views.' },
+      { day: 4, title: 'Temple Tour', description: 'Tanah Lot, Uluwatu cliff temple, and Kecak fire dance.' },
+      { day: 5, title: 'Cooking & Crafts', description: 'Traditional Balinese cooking class and silver workshop.' },
+      { day: 6, title: 'Beach & Surf', description: 'Full day at Seminyak and Canggu beaches with surf lesson.' },
+      { day: 7, title: 'Nusa Penida Day Trip', description: 'Snorkelling with manta rays and Kelingking cliff.' },
+      { day: 8, title: 'Departure', description: 'Morning spa, transfer to Ngurah Rai Airport.' },
+    ],
+  },
+  {
+    id: 'p2',
+    title: 'Santorini Luxury Getaway',
+    destinationId: 'd2',
+    price: 2499,
+    duration: 6,
+    difficulty: 'Easy',
+    includes: ['Business-class flights', 'Boutique cave hotel (5 nights)', 'Daily breakfast & dinner', 'Caldera boat tour', 'Wine tasting'],
+    excludes: ['Travel insurance', 'Lunches', 'Personal shopping', 'Optional excursions'],
+    images: [
+      'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800',
+      'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrive in Santorini', description: 'Transfer to Oia, check-in to cave suite, sunset welcome dinner.' },
+      { day: 2, title: 'Caldera Boat Tour', description: 'Full-day boat tour: hot springs, volcanic beaches, and snorkelling.' },
+      { day: 3, title: 'Fira & Imerovigli', description: 'Hike from Fira to Oia along the caldera rim, wine tasting.' },
+      { day: 4, title: 'Akrotiri & Red Beach', description: 'Archaeological site and the famous Red Beach.' },
+      { day: 5, title: 'Leisure & Spa', description: 'Morning yoga, infinity pool, afternoon at leisure.' },
+      { day: 6, title: 'Departure', description: 'Breakfast with caldera views, transfer to Santorini Airport.' },
+    ],
+  },
+  {
+    id: 'p3',
+    title: 'Inca Trail Adventure',
+    destinationId: 'd3',
+    price: 1899,
+    duration: 9,
+    difficulty: 'Hard',
+    includes: ['Flights to Cusco', 'Accommodation (8 nights)', 'Inca Trail permit', 'Expert guide', 'All meals on trail', 'Porter service'],
+    excludes: ['Travel insurance', 'Tips', 'Personal gear', 'Optional activities in Cusco'],
+    images: [
+      'https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800',
+      'https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrive in Cusco', description: 'Altitude acclimatisation, city tour, welcome dinner.' },
+      { day: 2, title: 'Sacred Valley', description: 'Pisac market, Ollantaytambo fortress, overnight lodge.' },
+      { day: 3, title: 'Inca Trail Day 1', description: 'Trailhead (KM82) to Ayapata camp — 12 km.' },
+      { day: 4, title: 'Inca Trail Day 2', description: 'Dead Woman\'s Pass (4,215 m) — hardest but most rewarding day.' },
+      { day: 5, title: 'Inca Trail Day 3', description: 'Cloud forest descent, Inca ruins at Wiñay Wayna.' },
+      { day: 6, title: 'Inca Trail Day 4 — Machu Picchu', description: 'Sun Gate sunrise, guided tour of Machu Picchu.' },
+      { day: 7, title: 'Machu Picchu Exploration', description: 'Huayna Picchu peak hike (optional), free afternoon.' },
+      { day: 8, title: 'Return to Cusco', description: 'Train to Aguas Calientes, bus to Cusco, farewell dinner.' },
+      { day: 9, title: 'Departure', description: 'Transfer to Alejandro Velasco Astete Airport.' },
+    ],
+  },
+  {
+    id: 'p4',
+    title: 'Serengeti Safari Experience',
+    destinationId: 'd4',
+    price: 3499,
+    duration: 7,
+    difficulty: 'Moderate',
+    includes: ['International flights', 'Luxury tented camps (6 nights)', 'All meals & park fees', 'Expert safari guide', 'Hot air balloon (1 morning)', 'Maasai village visit'],
+    excludes: ['Travel insurance', 'Tips', 'Personal items', 'Optional activities'],
+    images: [
+      'https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800',
+      'https://images.unsplash.com/photo-1547970810-dc1eac37d174?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrive Kilimanjaro', description: 'Transfer to Arusha, overnight briefing at lodge.' },
+      { day: 2, title: 'Tarangire National Park', description: 'Game drive — famous for elephant herds and baobab trees.' },
+      { day: 3, title: 'Ngorongoro Crater', description: 'Descend into the world\'s largest intact caldera for a full-day drive.' },
+      { day: 4, title: 'Enter Serengeti', description: 'Drive to Central Serengeti, afternoon game drive.' },
+      { day: 5, title: 'Balloon Safari', description: 'Pre-dawn balloon flight over the plains, champagne breakfast.' },
+      { day: 6, title: 'Maasai Village & Sundowner', description: 'Cultural visit and sunset game drive.' },
+      { day: 7, title: 'Departure', description: 'Morning game drive, fly to Kilimanjaro, international departure.' },
+    ],
+  },
+  {
+    id: 'p5',
+    title: 'Kyoto & Tokyo Cultural Tour',
+    destinationId: 'd5',
+    price: 2199,
+    duration: 10,
+    difficulty: 'Easy',
+    includes: ['Return flights', 'Hotels (9 nights)', 'JR Pass (7 days)', 'Guided temple tours', 'Tea ceremony', 'Sumo experience'],
+    excludes: ['Travel insurance', 'Most meals', 'Personal shopping', 'Optional activities'],
+    images: [
+      'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800',
+      'https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrive Tokyo', description: 'Transfer, Shinjuku orientation walk.' },
+      { day: 2, title: 'Tokyo Highlights', description: 'Shibuya crossing, Harajuku, Senso-ji Temple, Akihabara.' },
+      { day: 3, title: 'Tokyo to Kyoto', description: 'Bullet train, afternoon at Fushimi Inari.' },
+      { day: 4, title: 'Arashiyama', description: 'Bamboo grove, Tenryu-ji garden, monkey park, river boat.' },
+      { day: 5, title: 'Tea Ceremony & Gion', description: 'Traditional tea ceremony, geisha district evening walk.' },
+      { day: 6, title: 'Nara Day Trip', description: 'Friendly deer, Todai-ji temple, sake tasting.' },
+      { day: 7, title: 'Kinkaku-ji & Zen Gardens', description: 'Golden Pavilion, Ryoan-ji rock garden, Philosopher\'s Path.' },
+      { day: 8, title: 'Kyoto to Osaka', description: 'Osaka food tour — takoyaki, ramen, dotonbori.' },
+      { day: 9, title: 'Osaka Castle & Shopping', description: 'Castle grounds, Dotonbori, free shopping.' },
+      { day: 10, title: 'Departure', description: 'Transfer to Kansai International Airport.' },
+    ],
+  },
+  {
+    id: 'p6',
+    title: 'Amalfi Coast Drive & Cruise',
+    destinationId: 'd6',
+    price: 2799,
+    duration: 8,
+    difficulty: 'Easy',
+    includes: ['Flights to Naples', 'Boutique hotels (7 nights)', 'Breakfast daily', 'Private boat tour', 'Cooking class', 'Wine & cheese tasting'],
+    excludes: ['Travel insurance', 'Lunches & dinners', 'Personal expenses'],
+    images: [
+      'https://images.unsplash.com/photo-1534445538923-ab38668ef9b8?w=800',
+      'https://images.unsplash.com/photo-1538681105587-85640961bf8b?w=800',
+    ],
+    itinerary: [
+      { day: 1, title: 'Arrive Naples', description: 'Transfer to Positano, dinner overlooking the coast.' },
+      { day: 2, title: 'Positano & Praiano', description: 'Beach day, cliff-side stroll, sunset aperitivo.' },
+      { day: 3, title: 'Path of the Gods', description: 'Scenic hike from Bomerano to Positano, 7 km.' },
+      { day: 4, title: 'Amalfi Town & Ravello', description: 'Cathedral, paper museum, Villa Rufolo gardens.' },
+      { day: 5, title: 'Private Boat Tour', description: 'Explore sea caves, hidden beaches, and Capri island.' },
+      { day: 6, title: 'Cooking Class', description: 'Morning market, afternoon Neapolitan cooking class.' },
+      { day: 7, title: 'Sorrento & Pompeii', description: 'Limoncello farm visit, ruins of Pompeii.' },
+      { day: 8, title: 'Departure', description: 'Transfer to Naples International Airport.' },
+    ],
+  },
+]
+
+export function seedIfEmpty(): void {
+  if (typeof window === 'undefined') return
+  if (!localStorage.getItem('tour_destinations')) {
+    localStorage.setItem('tour_destinations', JSON.stringify(seedDestinations))
+  }
+  if (!localStorage.getItem('tour_packages')) {
+    localStorage.setItem('tour_packages', JSON.stringify(seedPackages))
+  }
+  if (!localStorage.getItem('tour_reviews')) {
+    localStorage.setItem('tour_reviews', JSON.stringify([]))
+  }
+  if (!localStorage.getItem('tour_bookings')) {
+    localStorage.setItem('tour_bookings', JSON.stringify([]))
+  }
+  if (!localStorage.getItem('tour_itineraries')) {
+    localStorage.setItem('tour_itineraries', JSON.stringify([]))
+  }
+}

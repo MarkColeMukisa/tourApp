@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/uccte/Desktop/tourApp/app/not-found.tsx"],"sourcesContent":["import Link from 'next/link'\r\n\r\nexport default function NotFound() {\r\n  return (\r\n    <div className=\"min-h-[70vh] flex flex-col items-center justify-center text-center px-4\">\r\n      <p className=\"text-8xl font-extrabold text-primary-200\">404</p>\r\n      <h1 className=\"text-3xl font-bold text-gray-900 mt-4\">Page not found</h1>\r\n      <p className=\"text-gray-500 mt-2 mb-8\">The page you're looking for doesn't exist.</p>\r\n      <Link href=\"/\" className=\"bg-primary-600 text-white font-semibold px-6 py-3 rounded-xl hover:bg-primary-700 transition-colors\">\r\n        Go Home\r\n      </Link>\r\n    </div>\r\n  )\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC;gBAAE,WAAU;0BAA2C;;;;;;0BACxD,8OAAC;gBAAG,WAAU;0BAAwC;;;;;;0BACtD,8OAAC;gBAAE,WAAU;0BAA0B;;;;;;0BACvC,8OAAC,0LAAI;gBAAC,MAAK;gBAAI,WAAU;0BAAsG;;;;;;;;;;;;AAKrI"}}]
+}
